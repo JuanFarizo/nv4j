@@ -1,6 +1,6 @@
 # Nv4J guide
 
-Short recipes for the things you do every day. Each one says what to press and what you should see. All keys in one table: [KEYS.md](KEYS.md). Install, measurements and limits: [README.md](../README.md). `<leader>` is Space. Start Nv4J with `nv4j` (an alias for `NVIM_APPNAME=nv4j nvim`).
+Short recipes for the things you do every day. Each one says what to press and what you should see. All keys in one table: [KEYS.md](KEYS.md). Install: [INSTALL.md](INSTALL.md). Measurements: [CAPABILITIES.md](CAPABILITIES.md). Limits: [LIMITATIONS.md](LIMITATIONS.md). `<leader>` is Space. Start Nv4J with `nv4j` (an alias for `NVIM_APPNAME=nv4j nvim`).
 
 ## 1. Open a project
 
